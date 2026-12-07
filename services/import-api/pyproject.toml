@@ -3,7 +3,7 @@ name = "import-api"
 version = "0.1.0"
 requires-python = ">=3.12"
 # Add libraries as you build the service: uv add --package import-api <library>
-dependencies = ["shopsphere-shared", "fastapi>=0.115"]
+dependencies = ["shopsphere-shared", "fastapi>=0.165.1"]
 
 [project.scripts]
 import-api = "import_api.main:run"
